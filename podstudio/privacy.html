@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodStudio — Politique de Confidentialité / Privacy Policy</title>
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      src: url('assets/fonts/Inter-Variable.ttf') format('truetype');
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'JetBrainsMono';
+      src: url('assets/fonts/JetBrainsMono-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'JetBrainsMono';
+      src: url('assets/fonts/JetBrainsMono-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #000000;
+      --surface: #161618;
+  
+      --border: rgba(255, 255, 255, 0.10);
+      --text-primary: #ffffff;
+      --text-secondary: rgba(235, 235, 245, 0.74);
+      --text-tertiary: rgba(235, 235, 245, 0.45);
+      --accent: #ff9f0a;
+      --accent-glow: rgba(255, 159, 10, 0.14);
+      --green: #30d158;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f2f2f7;
+        --surface: #ffffff;
+        --surface-elevated: #ffffff;
+        --border: rgba(0, 0, 0, 0.08);
+        --text-primary: #000000;
+        --text-secondary: rgba(60, 60, 67, 0.78);
+        --text-tertiary: rgba(60, 60, 67, 0.50);
+        --accent: #c86400;
+        --accent-glow: rgba(200, 100, 0, 0.10);
+        --green: #248a3d;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .brand h1 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .brand p {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-switch button {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent-glow);
+      color: var(--accent);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrainsMono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green);
+      background: rgba(48, 209, 88, 0.12);
+      border: 1px solid rgba(48, 209, 88, 0.28);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .card p, .card li {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .card li { margin-bottom: 6px; }
+
+    .mono {
+      font-family: 'JetBrainsMono', monospace;
+      font-size: 13px;
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="fr"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="assets/icon.png" alt="PodStudio Logo" />
+        <div>
+          <h1>PodStudio</h1>
+          <p>MMP Studio</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </header>
+
+    <!-- FRENCH -->
+    <main data-lang="fr">
+      <div class="badge">100% HORS-LIGNE · ZÉRO COLLECTE DE DONNÉES</div>
+
+      <section class="card">
+        <h2>1. Politique de confidentialité</h2>
+        <p>
+          <strong>PodStudio</strong>, édité par <strong>MMP Studio</strong>, est conçu dès l'origine pour respecter votre vie privée.
+          L'application fonctionne entièrement en local sur votre appareil, sans compte utilisateur, sans serveur distant et sans suivi publicitaire.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Données stockées localement</h2>
+        <p>Vos enregistrements audio, scripts, marqueurs de chapitres, bruitages importés et réglages restent strictement stockés dans le bac à sable local de votre appareil (base SQLite et fichiers locaux).</p>
+        <ul>
+          <li>Aucune donnée audio n'est envoyée vers des serveurs tiers.</li>
+          <li>Aucun outil d'analyse (Analytics) ni traceur publicitaire n'est intégré.</li>
+          <li>Vous pouvez supprimer vos épisodes, scripts et sons à tout moment depuis l'application.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Autorisations système utilisées</h2>
+        <ul>
+          <li><strong>Microphone :</strong> utilisé uniquement lorsque vous lancez un enregistrement dans Studio ou le défilement vocal (VAD).</li>
+          <li><strong>Reconnaissance vocale (optionnelle) :</strong> utilisée uniquement à votre demande lors de la dictée de script dans l'éditeur.</li>
+          <li><strong>Fichiers (optionnel) :</strong> utilisé uniquement lorsque vous importez vos propres sons (MP3/WAV/M4A) ou partagez un épisode exporté.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Achats intégrés</h2>
+        <p>
+          L'option <span class="mono">podstudio_pro</span> (achat unique) est traitée exclusivement par l'App Store (Apple) ou Google Play (Google). MMP Studio n'a accès à aucune information bancaire.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Contact</h2>
+        <p>
+          Pour toute question relative à la confidentialité, consultez la page <a href="support.html" style="color: var(--accent); text-decoration: none; font-weight: 600;">Support PodStudio</a>.
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <div class="badge">100% OFFLINE · ZERO DATA COLLECTION</div>
+
+      <section class="card">
+        <h2>1. Privacy Policy</h2>
+        <p>
+          <strong>PodStudio</strong>, published by <strong>MMP Studio</strong>, is built from the ground up with privacy first.
+          The app runs completely offline on your device with no user accounts, no cloud servers, and no ad tracking.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. On-Device Storage</h2>
+        <p>All audio recordings, scripts, chapter markers, custom sound effects, and preferences remain strictly inside your device's local sandbox (SQLite database and local files).</p>
+        <ul>
+          <li>No audio data is ever uploaded to third-party servers.</li>
+          <li>Zero analytics SDKs or advertising trackers are included.</li>
+          <li>You can permanently delete any episode, script, or imported sound inside the app.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li><strong>Microphone:</strong> accessed only while recording in Studio or using Voice-Activated Scroll (VAD).</li>
+          <li><strong>Speech Recognition (optional):</strong> used only when you tap dictation in the Script Editor.</li>
+          <li><strong>Files (optional):</strong> used only when importing custom audio files (MP3/WAV/M4A) or sharing an exported episode.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. In-App Purchases</h2>
+        <p>
+          The <span class="mono">podstudio_pro</span> one-time upgrade is processed securely by Apple App Store or Google Play Billing. MMP Studio never receives payment or billing details.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Contact</h2>
+        <p>
+          For any privacy questions, please visit the <a href="support.html" style="color: var(--accent); text-decoration: none; font-weight: 600;">PodStudio Support</a> page.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 MMP Studio · <a href="support.html">Support</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.body.classList.toggle('en', lang === 'en');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function () {
+      const preferred = navigator.language || navigator.userLanguage || 'en';
+      setLang(preferred.startsWith('fr') ? 'fr' : 'en');
+    })();
+  </script>
+</body>
+</html>

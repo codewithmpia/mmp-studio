@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodStudio — Support &amp; Guide</title>
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      src: url('assets/fonts/Inter-Variable.ttf') format('truetype');
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'JetBrainsMono';
+      src: url('assets/fonts/JetBrainsMono-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'JetBrainsMono';
+      src: url('assets/fonts/JetBrainsMono-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #000000;
+      --surface: #161618;
+      --border: rgba(255, 255, 255, 0.10);
+      --text-primary: #ffffff;
+      --text-secondary: rgba(235, 235, 245, 0.74);
+      --text-tertiary: rgba(235, 235, 245, 0.45);
+      --accent: #ff9f0a;
+      --accent-glow: rgba(255, 159, 10, 0.14);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f2f2f7;
+        --surface: #ffffff;
+        --border: rgba(0, 0, 0, 0.08);
+        --text-primary: #000000;
+        --text-secondary: rgba(60, 60, 67, 0.78);
+        --text-tertiary: rgba(60, 60, 67, 0.50);
+        --accent: #c86400;
+        --accent-glow: rgba(200, 100, 0, 0.10);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .brand h1 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .brand p {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-switch button {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent-glow);
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li { margin-bottom: 8px; }
+
+    .tag {
+      font-family: 'JetBrainsMono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-glow);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--accent);
+      color: #000000;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="fr"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="assets/icon.png" alt="PodStudio Logo" />
+        <div>
+          <h1>PodStudio Support</h1>
+          <p>MMP Studio</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </header>
+
+    <!-- FRENCH -->
+    <main data-lang="fr">
+      <section class="card">
+        <h2>Guide rapide</h2>
+        <ul>
+          <li><strong>Studio &amp; Prompteur :</strong> sélectionnez un script, ajustez la vitesse ou activez le défilement vocal (VAD), puis lancez l'enregistrement.</li>
+          <li><strong>Balises SFX dans le script :</strong> utilisez <span class="tag">+ SFX</span> dans l'éditeur pour insérer <span class="tag">[SFX:...]</span>. Le marqueur est enregistré automatiquement au passage du texte sans polluer la piste micro.</li>
+          <li><strong>Sons personnalisés :</strong> importez vos propres fichiers MP3, WAV ou M4A depuis l'onglet <strong>Sons</strong> (<span class="tag">+</span>).</li>
+          <li><strong>Lecteur &amp; Post-production :</strong> découpez le début/fin, activez ou désactivez <strong>Voix Studio (-16 LUFS)</strong>, ajoutez des chapitres et partagez un fichier mixé (voix + SFX).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Questions fréquentes</h2>
+        <ul>
+          <li><strong>Comment restaurer mon achat PodStudio Pro ?</strong><br />Allez dans <em>Réglages &gt; PodStudio Pro</em> puis touchez <em>Restaurer mes achats</em>.</li>
+          <li><strong>Où sont stockés mes enregistrements ?</strong><br />Uniquement sur votre appareil. Aucune copie n'est envoyée dans le cloud.</li>
+          <li><strong>Comment supprimer un marqueur SFX ou un chapitre ?</strong><br />Faites un appui long sur la pastille dans le lecteur audio.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Contacter MMP Studio</h2>
+        <p>Besoin d'aide ou d'une amélioration ? Écrivez-nous directement :</p>
+        <a class="cta" href="mailto:puludisu.apps@gmail.com?subject=PodStudio%20Support">puludisu.apps@gmail.com</a>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <section class="card">
+        <h2>Quick Start Guide</h2>
+        <ul>
+          <li><strong>Studio &amp; Teleprompter:</strong> pick a script, set scroll speed or enable Voice-Activated Scroll (VAD), then start recording.</li>
+          <li><strong>Script SFX Tags:</strong> tap <span class="tag">+ SFX</span> in the script editor to insert <span class="tag">[SFX:...]</span>. Cues are captured non-destructively at the exact timestamp without bleeding into your mic.</li>
+          <li><strong>Custom Sounds:</strong> import your own MP3, WAV, or M4A files from the <strong>Sounds</strong> tab (<span class="tag">+</span>).</li>
+          <li><strong>Player &amp; Post-Production:</strong> trim start/end, toggle <strong>Studio Voice (-16 LUFS)</strong>, add chapter markers, and share a mixed audio file (voice + SFX).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <ul>
+          <li><strong>How do I restore my PodStudio Pro purchase?</strong><br />Open <em>Settings &gt; PodStudio Pro</em> and tap <em>Restore Purchases</em>.</li>
+          <li><strong>Where are my recordings stored?</strong><br />Strictly on your device. Nothing is uploaded to external servers.</li>
+          <li><strong>How do I remove an SFX cue or chapter?</strong><br />Long-press any cue or chapter pill inside the audio player.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Contact MMP Studio</h2>
+        <p>Need help or have feedback? Reach out directly:</p>
+        <a class="cta" href="mailto:puludisu.apps@gmail.com?subject=PodStudio%20Support">puludisu.apps@gmail.com</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 MMP Studio · <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.body.classList.toggle('en', lang === 'en');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function () {
+      const preferred = navigator.language || navigator.userLanguage || 'en';
+      setLang(preferred.startsWith('fr') ? 'fr' : 'en');
+    })();
+  </script>
+</body>
+</html>
