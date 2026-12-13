@@ -19,6 +19,7 @@ dependencies.
 | **TeleStudio** | 100% offline 4K 60 FPS studio teleprompter with AI voice tracking & Duo Remote. | [App Store](https://apps.apple.com/eg/app/telestudio-4k-teleprompter/id6807757195) | _Coming soon_ |
 | **FastPure** | 100% offline intermittent fasting timer with metabolic stage tracking. | [App Store](https://apps.apple.com/eg/app/fastpure-intermittent-fasting/id6813655972) | _Coming soon_ |
 | **PodStudio** | 100% offline podcast recording, editing and production studio for podcasters. | _Coming soon_ | _Coming soon_ |
+| **TypoGrade** | Offline 3D LUT video color grading and multi-line kinetic typography studio for iOS and Android. | _Coming soon_ | _Coming soon_ |
 
 
 ## Live pages
@@ -45,6 +46,7 @@ GitHub account/organization name once the repo is pushed):
 - FastPure — Terms of Service (EULA): `/fastpure/terms.html`
 - PodStudio — Privacy Policy: `/podstudio/privacy.html`
 - PodStudio — Support: `/podstudio/support.html`
+- TypoGrade — Support: `/typograde/privacy.html`
 
 > The `/notaro/privacy.html`, `/skanzo/privacy.html`, `/leafpulse/privacy.html`, `/chronopace/privacy.html`,
 > `/telestudio/privacy.html`, and `/fastpure/privacy.html` URLs are the ones to provide in App Store Connect and Google

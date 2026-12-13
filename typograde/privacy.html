@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <title>TypoGrade — Politique de confidentialité / Privacy Policy</title>
+  <meta name="description" content="Politique de confidentialité de TypoGrade — Studio d'étalonnage LUT 3D et typographie cinétique 100 % hors-ligne. Zéro collecte de données." />
+  <link rel="icon" type="image/png" href="assets/app_icon_master.png" />
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/Inter-Regular.ttf") format("truetype");
+      font-weight: 400 700;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "SpaceGrotesk";
+      src: url("assets/fonts/SpaceGrotesk-Regular.ttf") format("truetype");
+      font-weight: 500 700;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: dark light;
+      --canvas: #0a0a0c;
+      --surface-1: #141416;
+      --surface-2: #1e1e22;
+      --border: #2c2c32;
+      --text-primary: #f2f2f5;
+      --text-secondary: #9c9ca4;
+      --text-tertiary: #8a8a96;
+      --accent: #e5a93c;
+      --on-accent: #0a0a0c;
+      --accent-soft: rgba(229, 169, 60, 0.14);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      --font-display: "SpaceGrotesk", -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --canvas: #f2f2f7;
+        --surface-1: #ffffff;
+        --surface-2: #e8e8ee;
+        --border: #d1d1d8;
+        --text-primary: #121216;
+        --text-secondary: #5a5a63;
+        --text-tertiary: #63636d;
+        --accent: #a86200;
+        --on-accent: #ffffff;
+        --accent-soft: rgba(168, 98, 0, 0.12);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      background-color: var(--canvas);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+
+    .lang-btn:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .hero {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+      margin: 0 0 12px;
+      overflow-wrap: break-word;
+    }
+
+    .hero-lead {
+      margin: 0 0 18px;
+      color: var(--text-secondary);
+      font-size: 16px;
+    }
+
+    .pledge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-pill);
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .meta-date {
+      margin: 14px 0 0;
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    section.card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+    }
+
+    section.card h2 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin: 0 0 10px;
+      color: var(--text-primary);
+    }
+
+    section.card p {
+      margin: 0 0 10px;
+      color: var(--text-secondary);
+    }
+
+    section.card p:last-child {
+      margin-bottom: 0;
+    }
+
+    section.card ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    section.card li {
+      margin-bottom: 6px;
+    }
+
+    section.card li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="https://codewithmpia.com" rel="noopener noreferrer">
+        <img src="assets/app_icon_master.png" alt="TypoGrade" width="44" height="44" />
+        <span class="brand-name">TypoGrade</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="true">Français</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </header>
+
+    <!-- FRENCH -->
+    <main id="content-fr">
+      <div class="hero">
+        <h1>Politique de confidentialité</h1>
+        <p class="hero-lead">
+          TypoGrade est conçu pour respecter intégralement votre vie privée. L'application fonctionne 100 % hors-ligne sur votre appareil et ne collecte aucune donnée personnelle.
+        </p>
+        <span class="pledge">100 % hors-ligne — Aucune donnée collectée</span>
+        <p class="meta-date">Dernière mise à jour : 13 décembre 2026</p>
+      </div>
+
+      <div class="sections">
+        <section class="card">
+          <h2>1. Aucune collecte de données</h2>
+          <p>
+            TypoGrade ne collecte, ne stocke sur aucun serveur distant, ne partage et ne vend aucune donnée personnelle ou technique.
+          </p>
+          <ul>
+            <li>Aucun compte utilisateur ni inscription requis.</li>
+            <li>Aucun SDK publicitaire, aucun outil d'analyse (analytics), aucun traqueur tiers.</li>
+            <li>Aucun identifiant publicitaire (IDFA / AAID) ni suivi inter-applications (ATT).</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>2. Traitement vidéo 100 % local</h2>
+          <p>
+            Toutes vos vidéos, vos étalonnages LUT 3D, vos fichiers <code>.cube</code> importés, vos titres cinétiques, vos brouillons, miniatures et favoris sont traités et conservés exclusivement en local sur votre appareil (GPU Metal 16-bit sur iOS, OpenGL ES sur Android).
+          </p>
+          <p>
+            Aucun fichier média n'est jamais téléversé vers le cloud ou vers un serveur tiers.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>3. Accès à la photothèque et suppression GPS</h2>
+          <p>
+            L'accès à votre photothèque (Photos) est demandé uniquement lorsque vous importez une vidéo à monter ou lorsque vous enregistrez la vidéo exportée dans votre galerie.
+          </p>
+          <p>
+            Par défaut, TypoGrade supprime automatiquement les métadonnées de localisation GPS des vidéos exportées afin de protéger votre vie privée lors du partage sur les réseaux sociaux.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>4. Achats intégrés et abonnements (TypoGrade Pro)</h2>
+          <p>
+            Les achats uniques (Accès à vie) et abonnements renouvelables (Mensuel et Annuel) sont traités exclusivement par <strong>Apple (App Store / StoreKit)</strong> ou <strong>Google (Google Play Billing)</strong> selon votre plateforme.
+          </p>
+          <p>
+            Le développeur n'a jamais accès à vos informations bancaires ou de facturation. Vous pouvez gérer ou annuler un abonnement à tout moment depuis les réglages de votre compte App Store ou Google Play.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>5. Conservation et suppression de vos données locales</h2>
+          <p>
+            Tous les brouillons, préférences et LUTs importées résident uniquement dans le stockage privé de l'application sur votre appareil. Supprimer un brouillon dans l'application ou désinstaller TypoGrade efface définitivement ces fichiers locaux.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>6. Confidentialité des enfants</h2>
+          <p>
+            TypoGrade ne collectant aucune donnée personnelle, aucune information concernant les enfants n'est recueillie ni traitée.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>7. Contact</h2>
+          <p>
+            Pour toute question relative à cette politique de confidentialité ou à l'application TypoGrade, vous pouvez contacter l'éditeur (MMP Studio / CodeWithMpia) :
+          </p>
+          <ul>
+            <li>Site web : <a href="https://codewithmpia.com" rel="noopener noreferrer">codewithmpia.com</a></li>
+            <li>Services : <a href="https://codewithmpia.com/services" rel="noopener noreferrer">codewithmpia.com/services</a></li>
+            <li>Contact & support : <a href="https://codewithmpia.com/contact" rel="noopener noreferrer">codewithmpia.com/contact</a></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" hidden>
+      <div class="hero">
+        <h1>Privacy Policy</h1>
+        <p class="hero-lead">
+          TypoGrade is built from the ground up to respect your privacy. The app runs 100% offline on your device and collects zero personal data.
+        </p>
+        <span class="pledge">100% Offline — Data Not Collected</span>
+        <p class="meta-date">Last updated: December 13, 2026</p>
+      </div>
+
+      <div class="sections">
+        <section class="card">
+          <h2>1. Zero Data Collection</h2>
+          <p>
+            TypoGrade does not collect, transmit, store on remote servers, share, or sell any personal or usage data.
+          </p>
+          <ul>
+            <li>No user account or sign-in required.</li>
+            <li>No advertising SDKs, no analytics SDKs, and no third-party trackers.</li>
+            <li>No advertising identifiers (IDFA / AAID) and no cross-app tracking.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>2. 100% On-Device Video Processing</h2>
+          <p>
+            All videos, 3D LUT grades, imported <code>.cube</code> files, kinetic titles, drafts, thumbnails, and favorites are processed and stored strictly on your device (16-bit Metal GPU on iOS, OpenGL ES on Android).
+          </p>
+          <p>
+            No video or media file is ever uploaded to any cloud or third-party server.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>3. Photo Library Access &amp; GPS Stripping</h2>
+          <p>
+            Photo Library permission is requested solely to let you select a video for editing and save your exported video back to Photos.
+          </p>
+          <p>
+            By default, TypoGrade automatically strips GPS location metadata from exported videos to help protect your privacy when sharing online.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>4. In-App Purchases &amp; Subscriptions (TypoGrade Pro)</h2>
+          <p>
+            One-time purchases (Lifetime) and auto-renewable subscriptions (Monthly and Annual) are processed exclusively by <strong>Apple (App Store / StoreKit)</strong> or <strong>Google (Google Play Billing)</strong>.
+          </p>
+          <p>
+            The developer never receives or stores your payment details. You can manage or cancel subscriptions anytime in your App Store or Google Play account settings.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>5. Local Data Control &amp; Deletion</h2>
+          <p>
+            All drafts, preferences, and imported LUTs live exclusively in the app's private storage on your device. Deleting a draft inside the app or uninstalling TypoGrade permanently removes those local files.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>6. Children's Privacy</h2>
+          <p>
+            Because TypoGrade collects no personal data whatsoever, no information from children is collected or processed.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>7. Contact</h2>
+          <p>
+            If you have any questions regarding this Privacy Policy or TypoGrade, please contact the developer (MMP Studio / CodeWithMpia):
+          </p>
+          <ul>
+            <li>Website: <a href="https://codewithmpia.com" rel="noopener noreferrer">codewithmpia.com</a></li>
+            <li>Services: <a href="https://codewithmpia.com/services" rel="noopener noreferrer">codewithmpia.com/services</a></li>
+            <li>Support &amp; Contact: <a href="https://codewithmpia.com/contact" rel="noopener noreferrer">codewithmpia.com/contact</a></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 MMP Studio — TypoGrade</span>
+      <div class="footer-links">
+        <a href="https://codewithmpia.com" rel="noopener noreferrer">codewithmpia.com</a>
+        <a href="https://codewithmpia.com/services" rel="noopener noreferrer">Services</a>
+        <a href="https://codewithmpia.com/contact" rel="noopener noreferrer">Support</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.lang-btn');
+      const fr = document.getElementById('content-fr');
+      const en = document.getElementById('content-en');
+
+      function setLang(lang) {
+        const isFr = lang === 'fr';
+        document.documentElement.lang = isFr ? 'fr' : 'en';
+        fr.hidden = !isFr;
+        en.hidden = isFr;
+        buttons.forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
+        });
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => setLang(btn.dataset.lang));
+      });
+
+      const navLang = (navigator.language || 'fr').toLowerCase();
+      setLang(navLang.startsWith('fr') ? 'fr' : 'en');
+    })();
+  </script>
+</body>
+</html>
